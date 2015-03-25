@@ -2,7 +2,7 @@
 
 Initial Release
 
-- Amazon Linux 2014.09.2
+- Amazon Linux 2015.03.0
 - Moodle 2.8.5
 - Moodle Module Plugins
     - Podcast 2.7
