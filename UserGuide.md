@@ -4,7 +4,7 @@ Moodle v2.8.5 for AMI.
 
 ## Platform
 
-- Amazon Linux 2014.09.2
+- Amazon Linux 2015.03.0
 - httpd 2.4.x
 - php 5.6.x
 - mysql 5.5.x
@@ -32,3 +32,11 @@ service mysqld (start|stop|status)
 ```
 
 MySQL Admin Login: root / YOUR_INSTANCE_ID
+
+## System paths for moodle
+
+- Path to du: `/usr/bin/du`
+- Path to aspell: `/usr/bin/aspell`
+- Path to dot: `/usr/bin/dot`
+- Path to ghostscript: `/usr/bin/gs`
+
