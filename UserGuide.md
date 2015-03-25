@@ -40,3 +40,11 @@ MySQL Admin Login: root / YOUR_INSTANCE_ID
 - Path to dot: `/usr/bin/dot`
 - Path to ghostscript: `/usr/bin/gs`
 
+## Administration
+
+### How to change setting of language?
+
+1. install pack of your language.
+    - `> Home > Site administration > Language > Language packs`
+2. change default setting
+    - `Home > Site administration > Language > Language settings`
