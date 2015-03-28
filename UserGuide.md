@@ -11,11 +11,10 @@ Moodle v2.8.5 for AMI.
 
 ## Usage
 
-## Endpoint
+## Log in via Web
 
 - https://${public_hostname}
-
-Administrator Login: admin / YOUR_INSTANCE_ID  
+    - Administrator Login: admin / YOUR_INSTANCE_ID  
 
 ## Manage Service
 
