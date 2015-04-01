@@ -47,3 +47,15 @@ MySQL Admin Login: root / YOUR_INSTANCE_ID
     - `> Home > Site administration > Language > Language packs`
 2. change default setting
     - `Home > Site administration > Language > Language settings`
+
+### How to use signed certificates ?
+
+The moodle AMI provides https with Self-Signed-Certificates by default.
+If you want to use your certificates, please replace like below steps.
+
+1. Upload your pemset to an instance.
+1. edit lines of /etc/httpd/conf.d/ssl.conf
+    - SSLCertificateFile
+    - SSLCertificateKeyFile
+    - SSLCertificateChainFile
+1. restart httpd by `service httpd restart`
