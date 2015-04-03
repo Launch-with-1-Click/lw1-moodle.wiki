@@ -57,5 +57,5 @@ If you want to use your certificates, please replace like below steps.
 1. edit lines of /etc/httpd/conf.d/ssl.conf
     - SSLCertificateFile
     - SSLCertificateKeyFile
-    - SSLCertificateChainFile
+    - SSLCertificateChainFile(optional)
 1. restart httpd by `service httpd restart`
