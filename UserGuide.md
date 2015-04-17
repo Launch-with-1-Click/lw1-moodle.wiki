@@ -16,8 +16,6 @@ Moodle v2.8.5 for AMI.
 - https://${public_hostname}
     - Administrator Login: admin / YOUR_INSTANCE_ID  
 
-> Note: Pentaho will spend about 80 seconds for initialize at first boot. Please wait if you saw `Service unavailable ` on your browser.
-
 ## Manage Service
 
 ### httpd process
