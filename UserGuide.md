@@ -1,6 +1,6 @@
 ## Moodle
 
-Moodle v2.8.5 for AMI.
+Moodle v2.8.x for AMI.
 
 ## Platform
 
