@@ -1,6 +1,6 @@
 ## Moodle
 
-Moodle v2.8.x for AMI.
+Moodle v2.8.x, v2.9.x for AMI.
 
 ## Platform
 
@@ -59,3 +59,7 @@ If you want to use your certificates, please replace like below steps.
     - SSLCertificateKeyFile
     - SSLCertificateChainFile(optional)
 1. restart httpd by `service httpd restart`
+
+## Upgrade
+
+Please see Official upgrade Guide - https://docs.moodle.org/29/en/Upgrading
