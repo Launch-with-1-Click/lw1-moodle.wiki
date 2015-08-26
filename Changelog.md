@@ -1,3 +1,14 @@
+## 26, Aug 2015
+
+- Moodle 2.9.1
+- Moodle Module Plugins
+    - Pcast 2.9
+    - Questionnaire 2.9.0
+    - Scheduler 2.7.1
+- Moodle Block Plugins
+    - Configurable Reports 2.3.7
+    - (Removed) Quickmail
+
 ## 25, Mar 2015
 
 Initial Release
