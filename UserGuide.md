@@ -11,6 +11,9 @@ Moodle v2.8.x, v2.9.x for AMI.
 
 ## Usage
 
+Once your AMI is running, enter the Public DNS into your web browser to access the Moodle interface.
+Login account is “Admin” and the initial password is the instance ID.
+
 ## Log in via Web
 
 - https://${public_hostname}
