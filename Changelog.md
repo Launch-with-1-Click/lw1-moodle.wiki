@@ -1,3 +1,14 @@
+## 17, Feb 2016
+
+- Amazon Linux 2015.09.1
+- Moodle 3.0.2
+- Moodle Module Plugins
+    - Pcast 2.9
+    - Questionnaire 3.0.0
+    - Scheduler 2.9.0
+- Moodle Block Plugins
+    - Configurable Reports 3.0.1
+
 ## 9, Nov 2015
 
 - Amazon Linux 2015.09.0
